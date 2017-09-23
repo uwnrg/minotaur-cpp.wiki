@@ -26,7 +26,7 @@ make
 make install
 ```
 
-### Aravis
+#### Aravis
 
 You will need to download a stable release from the official project repo. (At the time of writing this document, stable release is version 0.4 and can be found at http://ftp.gnome.org/pub/GNOME/sources/aravis/0.4/) 
 
